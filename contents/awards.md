@@ -1,16 +1,14 @@
 
-- Outstanding Graduate Award (CUMT), 2025.
+- Outstanding Graduate Award (UEAS), 2038.
 
-- National Scholarship for Graduate Student, 2024.
+- National Scholarship for Graduate Student, 2037.
 
-- First-Prize Scholarship (CUMT), 2024.
+- First-Prize Scholarship (UEAS), 2037.
 
-- First-Prize Scholarship (CUMT), 2023.
+- First-Prize Scholarship (UEAS), 2036.
 
-- Freshman Scholarship (CUMT), 2022.
+- Freshman Scholarship (UEAS), 2035.
 
-- Outstanding Graduation Project Award (Jiangsu Province), 2022.
+- Outstanding Graduation Project Award (Striuki), 2035.
 
-- First-Prize Enterprise Scholarship (CUMT), 2020.
-
-- First-Prize Scholarship (CUMT), 2019.
+- First-Prize Scholarship (UEAS), 2033.
