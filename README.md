@@ -1,69 +1,20 @@
+# 王若曦 (Ruoxi Wang)
 
+古文字學 / 數字人文。做楚簡字形識別、文獻結構化整理和上古音的合成檢驗。
 
-![Github Forks](https://img.shields.io/github/forks/senli1073/senli1073.github.io?style=flat)
-![Github Stars](https://img.shields.io/github/stars/senli1073/senli1073.github.io?style=flat)
-![License](https://img.shields.io/github/license/senli1073/senli1073.github.io)
-![Last Commit](https://img.shields.io/github/last-commit/senli1073/senli1073.github.io)
+*Chinese paleography and digital humanities.*
 
-# A simple Github Pages template for personal academic websites.
+## 在做
 
-## Preview
-[![Screenshot of the Website](https://raw.githubusercontent.com/senli1073/senli1073.github.io/main/screenshot_full.png)](https://senli1073.github.io/)
+- [楚簡相與析](https://github.com/XXL20060320/read_chujian_public)：楚簡單字識別與形近字檢索，低置信度時拒答。演示：http://8.137.13.55:7861/
+- 章黃字用數據庫：訓詁著作的結構化整理（未公開）
+- 上古音構擬的合成檢驗：[Zenodo 存檔](https://doi.org/10.5281/zenodo.25227291)
 
+## 小工具
 
-## Introduction
+- [cesim-decision-coach](https://github.com/XXL20060320/cesim-decision-coach)
+- [personal-investing-copilot](https://github.com/XXL20060320/personal-investing-copilot)
 
-This personal academic website template is based on [bootstrap](https://github.com/StartBootstrap/startbootstrap-new-age).
+Python · PyTorch · Gradio · FastAPI
 
-The template is designed to integrate Markdown files as content input.  There's no need to compile the webpage before deployment.  Upon loading, the Markdown files are automatically parsed and embedded into the page.
-
-This template supports LaTeX formula input. You can use `$...$` and `\(...\)` as delimiters for inline-math, or use `$$...$$` and `\[...\]` as delimiters for display-math. Macros such as `\ref{...}`, `\eqref{...}`, and `\begin{equation}...\end{equation}` are also supported. See [MathJax](https://docs.mathjax.org/en/latest/index.html) for more details.
-
-:milky_way: Demo: https://senli1073.github.io/
-
-
-## Getting Start
-### 1. Fork this repository
-The repository name should be `<username>.github.io`, which will also be your website's URL.
-
-
-### 2. Edit page content
-
-(1) Go to the folder where you want to store your project, and clone the new repository:
-```
-git clone https://github.com/<username>/<username>.github.io.git
-```
-The directory structure is as follows:
-
-```.
-.
-├── contents
-└── static
-    ├── assets
-    │   └── img
-    ├── css
-    └── js
-```
-
-(2) Modify the content of each section, which corresponds to `contents/*.md`.
-
-(3) Adjust the title, copyright information, and other text of the website in `contents/config.yml`
-
-(4) Replace background image and photo with new ones for your web pages in `static/assets/img/`
-
-(5) Push it: 
-```
-git commit -am 'init'
-git push
-```
-
-
-### 3. Enjoy
-
-Fire up a browser and go to `https://<username>.github.io`
-
-
-
-## License
-
-Copyright Sen Li, 2023. Licensed under an MIT license. You can copy and mess with this template.
+wruoxi2024@lzu.edu.cn
