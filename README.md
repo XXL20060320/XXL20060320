@@ -1,6 +1,6 @@
 # Ruoxi Wang
 
-古文字學 / 數字人文。
+古文字學 / 數位人文。
 
 *Chinese paleography and digital humanities.*
 
