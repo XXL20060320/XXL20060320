@@ -1,6 +1,6 @@
 # Ruoxi Wang
 
-古文字學 / 數字人文。做楚簡字形識別、文獻結構化整理和上古音的合成檢驗。
+古文字學 / 數字人文。
 
 *Chinese paleography and digital humanities.*
 
