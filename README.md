@@ -12,6 +12,7 @@
 
 ## 小工具
 
+- [top-conference-sota-narrative-skill](https://github.com/XXL20060320/top-conference-sota-narrative-skill)：頂會科研 agent skill（SOTA＋敘事），中英雙語，彙編自小紅書社群經驗。
 - [cesim-decision-coach](https://github.com/XXL20060320/cesim-decision-coach)
 - [personal-investing-copilot](https://github.com/XXL20060320/personal-investing-copilot)
 
