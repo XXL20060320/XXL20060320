@@ -7,7 +7,7 @@
 ## 在做
 
 - [楚簡相與析](https://github.com/XXL20060320/read_chujian_public)：楚簡單字識別與形近字檢索，低置信度時拒答。
-- 章黃字用數據庫：訓詁著作的結構化整理（未公開）
+- [章黃語言文字研究數據庫](https://github.com/XXL20060320/zhanghuang-db)：訓詁著作的結構化整理，網站代碼已開源（不含數據）。
 - 上古音構擬的合成檢驗：[Zenodo 存檔](https://doi.org/10.5281/zenodo.25227291)
 
 ## 小工具
